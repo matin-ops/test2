@@ -1,0 +1,29 @@
+---
+layout: default
+---
+<article class="prose">
+  <p class="meta"><a href="{{ '/' | relative_url }}">Startseite</a> › <a href="{{ '/blog/' | relative_url }}">Blog</a></p>
+  <h1>{{ page.headline | default: page.title }}</h1>
+  <p class="meta">
+    Von {{ site.author.name }} · Veröffentlicht am <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time>
+    {% if page.last_modified_at %}· Aktualisiert am <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: '%d.%m.%Y' }}</time>{% endif %}
+    {% if page.stand %}· Fakten: Stand {{ page.stand }}{% endif %}
+  </p>
+
+  {{ content }}
+
+  <div class="card pad">
+    <h2>Ihr nächster Schritt</h2>
+    <p>{{ page.cta }} Im kostenlosen Erstgespräch prüfen wir, ob eine Förderung zu Ihrem Vorhaben passt. Über die Förderung entscheidet immer die zuständige Stelle.</p>
+    <a class="btn" href="{{ '/' | relative_url }}#kontakt">Kostenloses Erstgespräch anfragen</a>
+  </div>
+
+  {% assign weitere = site.posts | where_exp: "p", "p.url != page.url" %}
+  {% if weitere.size > 0 %}
+  <h2>Das könnte Sie auch interessieren</h2>
+  <ul>
+    {% for p in weitere limit: 3 %}<li><a href="{{ p.url | relative_url }}">{{ p.headline | default: p.title }}</a></li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</article>

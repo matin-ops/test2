@@ -1,0 +1,20 @@
+---
+layout: default
+title: Blog zu Pro FIT und Forschungszulage
+description: "Verständliche Antworten auf Fragen zu Pro FIT und Forschungszulage für Technologie-Start-ups und entwickelnde Betriebe in Berlin."
+---
+<section class="hero">
+  <h1>Blog zu Pro FIT und Forschungszulage</h1>
+  <p class="sub">Verständliche Antworten auf Fragen, die Start-ups und Betriebe vor einem Antrag haben.</p>
+</section>
+<div class="cards">
+  {% for post in site.posts %}
+  <article class="card feature">
+    <p class="meta">{{ post.date | date: '%d.%m.%Y' }}</p>
+    <h2 style="font-size:18px"><a href="{{ post.url | relative_url }}">{{ post.headline | default: post.title }}</a></h2>
+    <p>{{ post.description }}</p>
+  </article>
+  {% else %}
+  <p class="sub">Die ersten Artikel sind in Vorbereitung.</p>
+  {% endfor %}
+</div>

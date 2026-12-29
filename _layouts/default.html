@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#0b1220" />
+  <title>{{ page.title }} | Reuter</title>
+  {% seo title=false %}
+  {% feed_meta %}
+  <link rel="stylesheet" href="{{ '/style.css' | relative_url }}" />
+</head>
+<body>
+  <div class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="{{ '/' | relative_url }}">
+        <div class="logo" aria-hidden="true"></div>
+        <div>Reuter <span style="color:var(--muted); font-weight:600">Fördermittelberatung</span></div>
+      </a>
+      <div class="nav-links">
+        <a href="{{ '/' | relative_url }}#leistungen">Leistungen</a>
+        <a href="{{ '/' | relative_url }}#programme">Programme</a>
+        <a href="{{ '/blog/' | relative_url }}">Blog</a>
+        <a href="{{ '/' | relative_url }}#kontakt" class="btn">Kostenloses Erstgespräch</a>
+      </div>
+    </div>
+  </div>
+  <main class="container">
+    {{ content }}
+    {% include footer.html %}
+  </main>
+</body>
+</html>
