@@ -1,0 +1,25 @@
+# GitHub Pages baut die Website bei jeder Änderung auf "main" automatisch neu.
+title: Reuter Fördermittelberatung
+description: Fördermittelberatung in Berlin für Pro FIT und Forschungszulage
+lang: de
+locale: de_DE
+timezone: Europe/Berlin
+url: https://matin-ops.github.io   # bei eigener Domain ändern
+baseurl: /test2                    # bei eigener Domain leer lassen: ""
+email: ""                          # Empfänger des Kontaktformulars, noch offen
+
+author:
+  type: Organization
+  name: Reuter Fördermittelberatung
+  url: https://matin-ops.github.io/test2/
+
+permalink: /blog/:title/
+
+plugins:
+  - jekyll-seo-tag   # Titel, Beschreibung, Canonical, Open Graph, strukturierte Daten
+  - jekyll-sitemap   # /sitemap.xml
+  - jekyll-feed      # /feed.xml
+
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}
