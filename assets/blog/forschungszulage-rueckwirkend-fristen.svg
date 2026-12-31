@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 560" role="img" aria-labelledby="t d" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif">
+  <title id="t">Fristen der Forschungszulage am Beispiel des Wirtschaftsjahres 2023</title>
+  <desc id="d">Zeitstrahl: Kosten entstehen 2023. Antrag bei der BSFZ bis 31.12.2027. Entscheidung wird im Beispiel im Frühjahr 2028 endgültig. Antrag beim Finanzamt bis 31.12.2030.</desc>
+  <rect width="400" height="560" rx="16" fill="#0b1220"/>
+  <text x="28" y="44" fill="#eaf0ff" font-size="21" font-weight="700">Zwei Anträge, zwei Fristen</text>
+  <text x="28" y="70" fill="#9aa7bf" font-size="16">Beispiel: Wirtschaftsjahr 2023</text>
+  <path d="M46 116V464" stroke="#33415f" stroke-width="3"/>
+  <g fill="#0b1220" stroke-width="4">
+    <circle cx="46" cy="116" r="10" stroke="#9aa7bf"/>
+    <circle cx="46" cy="226" r="10" stroke="#6ee7ff" fill="#6ee7ff"/>
+    <circle cx="46" cy="354" r="10" stroke="#9aa7bf"/>
+    <circle cx="46" cy="464" r="10" stroke="#a78bfa" fill="#a78bfa"/>
+  </g>
+  <g fill="#9aa7bf" font-size="16">
+    <text x="78" y="122">2023</text>
+    <text x="78" y="232" fill="#6ee7ff" font-weight="700">1. Antrag: bis 31.12.2027</text>
+    <text x="78" y="360">Frühjahr 2028 (angenommen)</text>
+    <text x="78" y="470" fill="#c4b5fd" font-weight="700">2. Antrag: bis 31.12.2030</text>
+  </g>
+  <g fill="#eaf0ff" font-size="19" font-weight="600">
+    <text x="78" y="149">Kosten für das Projekt entstehen</text>
+    <text x="78" y="259">Bescheinigung bei der BSFZ</text>
+    <text x="78" y="387">Entscheidung wird endgültig</text>
+    <text x="78" y="497">Zulage beim Finanzamt</text>
+  </g>
+  <g fill="#9aa7bf" font-size="16">
+    <text x="78" y="285">Vier Jahre nach Ende des Jahres 2023</text>
+    <text x="78" y="523">Zwei Jahre nach Ende des Jahres 2028</text>
+  </g>
+</svg>

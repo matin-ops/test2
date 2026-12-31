@@ -51,6 +51,11 @@ Bisher konnte die Zeit ablaufen, während die BSFZ noch prüfte. Seit dem 23.12.
 
 **Ein Beispiel:** Sie stellen den Antrag für 2022 noch im Dezember 2026. Die Entscheidung wird im Frühjahr 2027 endgültig. Dann bleibt für den Antrag beim Finanzamt Zeit bis zum 31.12.2029.
 
+<figure>
+<img src="{{ '/assets/blog/forschungszulage-rueckwirkend-fristen.svg' | relative_url }}" width="400" height="560" loading="lazy" alt="Zeitstrahl für das Wirtschaftsjahr 2023: Antrag bei der BSFZ bis 31.12.2027, Entscheidung im Beispiel im Frühjahr 2028 endgültig, Antrag beim Finanzamt bis 31.12.2030.">
+<figcaption>So greifen die beiden Fristen ineinander, wenn der erste Antrag rechtzeitig gestellt ist. Stand Dezember 2026, nach § 12 Abs. 2 Forschungszulagengesetz.</figcaption>
+</figure>
+
 Zwei Dinge ändert die neue Regel nicht:
 
 - Der Antrag bei der BSFZ selbst muss innerhalb der vier Jahre gestellt sein.
@@ -120,29 +125,32 @@ Für ein fertiges Projekt ist auch Pro FIT keine Alternative, denn dort muss der
 
 ## Häufige Fragen
 
-### Unser Projekt ist gescheitert. Können wir trotzdem einen Antrag stellen?
-
-Ja. Ein gescheitertes oder abgebrochenes Projekt ist nach Angaben der BSFZ nicht ausgeschlossen. Nach einem Abbruch zählen nur die Kosten, die bis dahin entstanden sind. Beschreiben Sie die Fehlversuche offen, denn sie zeigen das technische Risiko.
-
-### Brauchen wir für jedes Jahr eine neue Bescheinigung?
-
-Nein, eine Bescheinigung gilt für alle Wirtschaftsjahre, in denen das Projekt läuft, solange sich inhaltlich nichts ändert. Beim Finanzamt stellen Sie dagegen für jedes Wirtschaftsjahr einen eigenen Antrag.
-
-### Wie lange dauert die Prüfung bei der BSFZ?
-
-Die BSFZ nennt drei Monate ab der Eingangsbestätigung (Stand Dezember 2026). Muss sie Unterlagen nachfordern, sollten Sie mehr Zeit einplanen.
-
-### Was kostet der Antrag?
-
-Antrag und Bescheinigung sind laut BSFZ kostenlos (Stand Dezember 2026). Kosten können für Beratung und Steuerberatung entstehen. Wer intern Zeit hat und gut schreibt, kann den Antrag auch selbst stellen.
-
-### Müssen wir die Stundenzettel gleich mitschicken?
-
-Bei der BSFZ nicht, dort zählt die Beschreibung des Projekts. Das Finanzamt kann die Aufzeichnungen später anfordern. Sie sollten deshalb fertig sein, bevor Sie dort Beträge angeben.
-
-### Was tun, wenn die BSFZ ablehnt?
-
-Gegen eine Ablehnung können Sie Widerspruch einlegen. Prüfen Sie vorher, ob im Antrag wirklich steht, was technisch neu und unsicher war. Häufig beschreibt der Text nur den Nutzen für Kunden.
+<div class="faq">
+<details>
+<summary><h3>Unser Projekt ist gescheitert. Können wir trotzdem einen Antrag stellen?</h3></summary>
+<p>Ja. Ein gescheitertes oder abgebrochenes Projekt ist nach Angaben der BSFZ nicht ausgeschlossen. Nach einem Abbruch zählen nur die Kosten, die bis dahin entstanden sind. Beschreiben Sie die Fehlversuche offen, denn sie zeigen das technische Risiko.</p>
+</details>
+<details>
+<summary><h3>Brauchen wir für jedes Jahr eine neue Bescheinigung?</h3></summary>
+<p>Nein, eine Bescheinigung gilt für alle Wirtschaftsjahre, in denen das Projekt läuft, solange sich inhaltlich nichts ändert. Beim Finanzamt stellen Sie dagegen für jedes Wirtschaftsjahr einen eigenen Antrag.</p>
+</details>
+<details>
+<summary><h3>Wie lange dauert die Prüfung bei der BSFZ?</h3></summary>
+<p>Die BSFZ nennt drei Monate ab der Eingangsbestätigung (Stand Dezember 2026). Muss sie Unterlagen nachfordern, sollten Sie mehr Zeit einplanen.</p>
+</details>
+<details>
+<summary><h3>Was kostet der Antrag?</h3></summary>
+<p>Antrag und Bescheinigung sind laut BSFZ kostenlos (Stand Dezember 2026). Kosten können für Beratung und Steuerberatung entstehen. Wer intern Zeit hat und gut schreibt, kann den Antrag auch selbst stellen.</p>
+</details>
+<details>
+<summary><h3>Müssen wir die Stundenzettel gleich mitschicken?</h3></summary>
+<p>Bei der BSFZ nicht, dort zählt die Beschreibung des Projekts. Das Finanzamt kann die Aufzeichnungen später anfordern. Sie sollten deshalb fertig sein, bevor Sie dort Beträge angeben.</p>
+</details>
+<details>
+<summary><h3>Was tun, wenn die BSFZ ablehnt?</h3></summary>
+<p>Gegen eine Ablehnung können Sie Widerspruch einlegen. Prüfen Sie vorher, ob im Antrag wirklich steht, was technisch neu und unsicher war. Häufig beschreibt der Text nur den Nutzen für Kunden.</p>
+</details>
+</div>
 
 ## Quellen
 
