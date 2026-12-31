@@ -4,11 +4,12 @@ layout: default
 <article class="prose">
   <p class="meta"><a href="{{ '/' | relative_url }}">Startseite</a> › <a href="{{ '/blog/' | relative_url }}">Blog</a></p>
   <h1>{{ page.headline | default: page.title }}</h1>
-  <p class="meta">
-    Von {{ site.author.name }} · Veröffentlicht am <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time>
+  <div class="meta byline">
+    <img class="autor-foto" src="{{ site.autorin.foto | relative_url }}" width="44" height="44" alt="">
+    <p>Von <a href="#autorin">{{ site.autorin.name }}</a> · Veröffentlicht am <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%d.%m.%Y' }}</time>
     {% if page.last_modified_at %}· Aktualisiert am <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: '%d.%m.%Y' }}</time>{% endif %}
-    {% if page.stand %}· Fakten: Stand {{ page.stand }}{% endif %}
-  </p>
+    {% if page.stand %}· Fakten: Stand {{ page.stand }}{% endif %}</p>
+  </div>
 
   {% comment %} Das Erstgespräch steht immer direkt über den Quellen, sonst am Ende des Textes. {% endcomment %}
   {% assign quellen = '<h2 id="quellen">' %}
@@ -22,6 +23,16 @@ layout: default
   </div>
 
   {% if teile.size > 1 %}{{ quellen }}{{ teile[1] }}{% endif %}
+
+  <div class="card pad autor-box" id="autorin">
+    <img class="autor-foto" src="{{ site.autorin.foto | relative_url }}" width="88" height="88" loading="lazy" alt="Porträt von {{ site.autorin.name }}">
+    <div>
+      <p class="meta">Über die Autorin</p>
+      <h2>{{ site.autorin.name }}</h2>
+      <p class="meta">{{ site.autorin.rolle }}</p>
+      <p>{{ site.autorin.text }}{% if site.autorin.linkedin != "" %} <a href="{{ site.autorin.linkedin }}">{{ site.autorin.name }} auf LinkedIn</a>{% endif %}</p>
+    </div>
+  </div>
 
   {% assign weitere = site.posts | where_exp: "p", "p.url != page.url" %}
   {% if weitere.size > 0 %}
