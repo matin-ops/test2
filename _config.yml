@@ -13,6 +13,14 @@ author:
   name: Reuter Fördermittelberatung
   url: https://matin-ops.github.io/test2/
 
+# Autorin, die in jedem Artikel oben und in der Box am Ende erscheint
+autorin:
+  name: Jana Reuter
+  rolle: Gründerin
+  text: Jana Reuter hat die Reuter Fördermittelberatung in Berlin gegründet. Zuvor war sie Projektleiterin in der Softwareentwicklung.
+  foto: /assets/autoren/jana-reuter.jpg
+  linkedin: ""                     # Adresse eintragen, dann erscheint der Link
+
 permalink: /blog/:title/
 
 plugins:

@@ -156,6 +156,13 @@ textarea{min-height: 110px; resize: vertical}
 .prose th{background:var(--card)}
 .prose .card{margin-top:28px}
 .prose .card h2{margin-top:0}
+.byline{display:flex; align-items:center; gap:12px; margin:14px 0}
+.byline p{margin:0; line-height:1.5}
+.prose .autor-foto{flex:0 0 auto; border-radius:50%; object-fit:cover}
+.autor-box{display:flex; align-items:flex-start; gap:18px; scroll-margin-top:100px}
+.prose .autor-box h2{margin:0; font-size:21px}
+.autor-box p{margin:8px 0 0}
+.autor-box p.meta{margin:0}
 .prose figure{margin:28px 0}
 .prose figure img{display:block; margin:0 auto}
 .prose figcaption{margin:10px auto 0; max-width:60ch; color:var(--muted); font-size:14px; line-height:1.5; text-align:center}
