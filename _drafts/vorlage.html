@@ -1,0 +1,105 @@
+---
+# HTML-Vorlage für neue Artikel. Kopieren nach _posts/JJJJ-MM-TT-kurze-suchfrage.html
+# Die Adresse wird automatisch /blog/kurze-suchfrage/ (Umlaute als ae, oe, ue).
+# Text in eckigen Klammern ersetzen. Bausteine mit "optional" dürfen entfallen.
+# Überschrift, Datum, Erstgespräch und weitere Artikel ergänzt _layouts/post.html.
+# Dateien in _drafts erscheinen nicht auf der Website.
+title: "[SEO-Titel, Suchfrage möglichst weit vorn, „| Reuter“ wird automatisch ergänzt]"
+headline: "[Suchfrage als Überschrift, so wie Kunden sprechen]"
+description: "[Meta-Beschreibung: Antwort und Nutzen in ein bis zwei Sätzen]"
+stand: "[Monat Jahr]"
+cta: "[Ein Satz zum Thema des Artikels.]"
+# last_modified_at: JJJJ-MM-TT   (nur nach einer echten inhaltlichen Änderung)
+---
+
+<h2 id="kurz">Das Wichtigste in Kürze</h2>
+<ul>
+  <li>[Direkte Antwort auf die Suchfrage]</li>
+  <li>[Wichtigste Bedingung oder Frist, Stand Monat Jahr]</li>
+  <li>[Häufigster Irrtum oder wichtigste Grenze]</li>
+</ul>
+
+<h2 id="inhalt">Inhalt</h2>
+<ul>
+  <li><a href="#antwort">[Antwort im Detail]</a></li>
+  <li><a href="#vergleich">[Voraussetzungen oder Vergleich]</a></li>
+  <li><a href="#vorgehen">So gehen Sie vor</a></li>
+  <li><a href="#grenzen">Wann es sich nicht lohnt</a></li>
+  <li><a href="#fragen">Häufige Fragen</a></li>
+  <li><a href="#quellen">Quellen</a></li>
+</ul>
+
+<p>[Einstieg: konkrete Situation aus Lesersicht, zwei bis vier Sätze. Die Sorge benennen, dann sagen, was der Artikel klärt.]</p>
+
+<h2 id="antwort">[Antwort im Detail]</h2>
+<p>[Erst die Antwort, dann die Begründung. Passende Artikel direkt im Text verlinken.]</p>
+
+<!-- Pflicht: mindestens eine Grafik, die etwas erklärt (Ablauf, Fristen, Vergleich).
+     Datei: assets/blog/kurze-suchfrage-thema.svg, Schrift im Bild mindestens 16 bei 400 Breite.
+     Der Alternativtext nennt die Aussage der Grafik samt Zahlen. -->
+<figure>
+  <img src="{{ '/assets/blog/[datei].svg' | relative_url }}" width="400" height="560" loading="lazy" alt="[Aussage der Grafik in ein bis zwei Sätzen]">
+  <figcaption>[Was die Grafik zeigt. Stand Monat Jahr, Quelle.]</figcaption>
+</figure>
+
+<!-- optional: Tabelle, wenn mehrere Programme, Phasen oder Bedingungen verglichen werden -->
+<h2 id="vergleich">[Voraussetzungen oder Vergleich]</h2>
+<table>
+  <thead>
+    <tr><th>[Merkmal]</th><th>[Programm A]</th><th>[Programm B]</th></tr>
+  </thead>
+  <tbody>
+    <tr><td>[Bedingung]</td><td>[Wert]</td><td>[Wert]</td></tr>
+    <tr><td>[Bedingung]</td><td>[Wert]</td><td>[Wert]</td></tr>
+  </tbody>
+</table>
+
+<h2 id="vorgehen">So gehen Sie vor</h2>
+<ol>
+  <li><strong>[Schritt.]</strong> [Klare Handlung]</li>
+  <li><strong>[Schritt.]</strong> [Klare Handlung]</li>
+  <li><strong>[Schritt.]</strong> [Klare Handlung]</li>
+</ol>
+
+<blockquote>
+  <p>Aus der Beratung: [Verallgemeinerte Erfahrung, ohne Zitat und ohne erkennbare Kundendetails]</p>
+</blockquote>
+
+<h2 id="grenzen">Wann es sich nicht lohnt</h2>
+<p>[Ehrliche Grenzen und Alternativen]</p>
+
+<!-- Pflicht: sechs Fragen, jede aufklappbar. Antwort in zwei bis vier Sätzen. -->
+<h2 id="fragen">Häufige Fragen</h2>
+<div class="faq">
+  <details>
+    <summary><h3>[Frage 1, wie Kunden sie stellen]</h3></summary>
+    <p>[Antwort]</p>
+  </details>
+  <details>
+    <summary><h3>[Frage 2]</h3></summary>
+    <p>[Antwort]</p>
+  </details>
+  <details>
+    <summary><h3>[Frage 3]</h3></summary>
+    <p>[Antwort]</p>
+  </details>
+  <details>
+    <summary><h3>[Frage 4]</h3></summary>
+    <p>[Antwort]</p>
+  </details>
+  <details>
+    <summary><h3>[Frage 5]</h3></summary>
+    <p>[Antwort]</p>
+  </details>
+  <details>
+    <summary><h3>[Frage 6]</h3></summary>
+    <p>[Antwort]</p>
+  </details>
+</div>
+
+<!-- Das Erstgespräch erscheint automatisch hier, direkt über den Quellen. Dafür id="quellen" nicht ändern. -->
+<h2 id="quellen">Quellen</h2>
+<p>Alle Quellen abgerufen am [Datum]. Dieser Artikel ersetzt keine Steuer- oder Rechtsberatung.</p>
+<ul>
+  <li>[Stelle]: <a href="[Link]">[Titel]</a></li>
+</ul>
