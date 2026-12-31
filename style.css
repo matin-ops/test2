@@ -167,6 +167,10 @@ textarea{min-height: 110px; resize: vertical}
 .faq summary:focus-visible{outline:2px solid var(--acc); outline-offset:2px; border-radius:14px}
 .faq summary h3{margin:0; font-size:18px; line-height:1.4}
 .faq details p{margin:0; padding:0 18px 16px}
+.check-tool label{display:block; margin-bottom:6px; font-size:15px}
+.check-tool select{width:100%; padding:12px; border-radius:12px; border:1px solid rgba(154,167,191,.35); background:var(--bg); color:var(--text); font:inherit; font-size:16px}
+.check-tool select:focus-visible{outline:2px solid var(--acc); outline-offset:2px}
+#check-ergebnis{margin-bottom:0; padding:12px 14px; border-left:3px solid var(--acc); background:var(--bg)}
 .meta{color:var(--muted); font-size:14px}
 
 @media (max-width: 720px){
