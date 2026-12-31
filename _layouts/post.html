@@ -10,13 +10,18 @@ layout: default
     {% if page.stand %}· Fakten: Stand {{ page.stand }}{% endif %}
   </p>
 
-  {{ content }}
+  {% comment %} Das Erstgespräch steht immer direkt über den Quellen, sonst am Ende des Textes. {% endcomment %}
+  {% assign quellen = '<h2 id="quellen">' %}
+  {% assign teile = content | split: quellen %}
+  {{ teile[0] }}
 
   <div class="card pad">
     <h2>Ihr nächster Schritt</h2>
     <p>{{ page.cta }} Im kostenlosen Erstgespräch prüfen wir, ob eine Förderung zu Ihrem Vorhaben passt. Über die Förderung entscheidet immer die zuständige Stelle.</p>
     <a class="btn" href="{{ '/' | relative_url }}#kontakt">Kostenloses Erstgespräch anfragen</a>
   </div>
+
+  {% if teile.size > 1 %}{{ quellen }}{{ teile[1] }}{% endif %}
 
   {% assign weitere = site.posts | where_exp: "p", "p.url != page.url" %}
   {% if weitere.size > 0 %}
